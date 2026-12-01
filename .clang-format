@@ -1,0 +1,4 @@
+BasedOnStyle: Google
+ColumnLimit: 150
+Language: Cpp
+SortIncludes: false
